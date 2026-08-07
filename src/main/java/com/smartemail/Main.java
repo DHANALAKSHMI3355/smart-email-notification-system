@@ -11,7 +11,7 @@ import javax.swing.SwingUtilities;
 public class Main {
 
     public static void main(String[] args) {
-        AppLogger.info("Starting Smart Email & Message Notification System...");
+        AppLogger.info("Starting Smart Email Notification System...");
 
         // 1. Initialize Modern FlatLaf Theme
         ThemeManager.setupTheme();
